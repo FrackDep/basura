@@ -1,0 +1,66 @@
+descripcion del codigo parte por parte\
+
+     Variables
+buscan las cartas seleccionadas por el jugador, mantiene el bloqueo de las imagenes,
+lleva el conteo de intentos y el tiempo que hemos mantenido en el juego
+
+Variables
+primeraCarta / segundaCarta → guardan las 2 cartas que eliges
+bloqueo → evita hacer clic mientras se comparan
+intentos → cuántas veces intentas
+parejasEncontradas → cuántas parejas llevas
+tiempo → segundos jugando
+
+
+
+
+
+iniciarTiempo()
+Empieza el cronómetro
+Cada segundo suma 1 y lo muestra en pantalla
+
+
+
+crearTablero()
+
+Hace todo el juego:
+
+1. Limpia el tablero
+Borra cartas anteriores
+
+2. Crea y mezcla cartas
+Duplica las imágenes (para hacer parejas)
+Las mezcla al azar
+
+3. Crea cada carta
+Una cara oculta (reverso)
+Una cara con la imagen
+
+4. Cuando haces clic:
+
+Primera carta
+Se guarda
+
+Segunda carta
+Se guarda
+Suma un intento
+
+
+Compara:
+Si son iguales:
+Se quedan visibles
+Suma una pareja
+Si completas todas → ganas 
+
+
+Si no son iguales:
+Espera 1 segundo
+Se voltean otra vez
+
+
+reiniciarJuego()
+Reinicia todo:
+cartas
+intentos
+tiempo
+Crea un tablero nuevo
